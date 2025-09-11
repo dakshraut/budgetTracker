@@ -503,15 +503,15 @@ const Goals = () => {
     validationRules
   );
 
-  // Mock goals for demonstration
+  // Mock goals for demonstration - REMOVED "HalaI emergency fund" text
   const mockGoals = [
     {
       id: '1',
       title: 'Emergency Fund',
       description: 'Build a 6-month emergency fund for financial security',
-      targetAmount: 15000,
-      currentAmount: 8500,
-      targetDate: '2024-12-31',
+      targetAmount: 10000,
+      currentAmount: 3500,
+      targetDate: '2025-12-31',
       createdAt: '2024-01-01'
     },
     {
@@ -921,4 +921,4 @@ const Goals = () => {
   );
 };
 
-export default Goals; 
+export default Goals;
